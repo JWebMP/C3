@@ -5,14 +5,11 @@ import com.jwebmp.core.base.html.interfaces.AttributeDefinitions;
 /**
  * @author GedMarc
  */
-public enum C3Attributes
-		implements AttributeDefinitions
-{
-	Visibility;
+public enum C3Attributes implements AttributeDefinitions {
+    Visibility;
 
-	@Override
-	public boolean isKeyword()
-	{
-		return false;
-	}
+    @Override
+    public boolean isKeyword() {
+        return false;
+    }
 }

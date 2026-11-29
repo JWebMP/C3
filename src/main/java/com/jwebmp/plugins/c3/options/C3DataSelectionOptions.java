@@ -8,14 +8,9 @@ import com.jwebmp.core.htmlbuilder.javascript.JavaScriptPart;
  * @author GedMarc
  * @since 09 Mar 2016
  */
-public class C3DataSelectionOptions
-		extends JavaScriptPart<C3DataSelectionOptions>
-{
+public class C3DataSelectionOptions extends JavaScriptPart<C3DataSelectionOptions> {
 
-
-	public C3DataSelectionOptions()
-	{
-		//Nothing Needed
-	}
-
+    public C3DataSelectionOptions() {
+        // Nothing Needed
+    }
 }

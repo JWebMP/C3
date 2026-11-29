@@ -7,8 +7,4 @@ import com.jwebmp.core.base.html.interfaces.GlobalChildren;
  * @version 1.0
  * @since 07 Aug 2015
  */
-public interface C3Children
-		extends GlobalChildren
-{
-
-}
+public interface C3Children extends GlobalChildren {}
