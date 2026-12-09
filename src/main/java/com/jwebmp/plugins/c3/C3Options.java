@@ -17,16 +17,16 @@ import com.jwebmp.plugins.c3.options.data.C3DataOptions;
  * 		<p>
  * @since Mar 9, 2016
  */
-public class C3Options extends JavaScriptPart<C3Options> {
+public class C3Options<J extends C3Options<J>> extends JavaScriptPart<J> {
 
     private String bindto;
-    private C3SizeOptions size;
-    private C3PaddingOptions padding;
-    private C3ColourOptions color;
-    private C3InteractionsOptions interaction;
-    private C3TransitionOptions transition;
+    private C3SizeOptions<?> size;
+    private C3PaddingOptions<?> padding;
+    private C3ColourOptions<?> color;
+    private C3InteractionsOptions<?> interaction;
+    private C3TransitionOptions<?> transition;
 
-    private C3DataOptions data;
+    private C3DataOptions<?> data;
     private C3AxisOptions axis;
     private C3GridOptions grid;
     private C3RegionOptions region;
@@ -41,9 +41,10 @@ public class C3Options extends JavaScriptPart<C3Options> {
     // onresize onresized
 
     /**
-     * Construct a new C3 Options Object with the component to specify as the bind
+     * Construct a new C3 Options Object. The chart is bound to its component by {@link C3Feature} when it renders, unless {@link
+     * #setBindto(String)} names another target.
      *
-     * @param bindTo
+     * @param bindTo the component the options belong to, may be null
      */
     public C3Options(IComponentHierarchyBase<?, ?> bindTo) {}
 
@@ -86,8 +87,10 @@ public class C3Options extends JavaScriptPart<C3Options> {
      *
      * @param bindto
      */
-    public void setBindto(Component bindto) {
+    @SuppressWarnings("unchecked")
+    public J setBindto(Component bindto) {
         this.bindto = bindto.getID(true);
+        return (J) this;
     }
 
     /**
@@ -106,8 +109,10 @@ public class C3Options extends JavaScriptPart<C3Options> {
      *
      * @param bindto
      */
-    public void setBindto(String bindto) {
+    @SuppressWarnings("unchecked")
+    public J setBindto(String bindto) {
         this.bindto = bindto;
+        return (J) this;
     }
 
     /**
@@ -115,9 +120,9 @@ public class C3Options extends JavaScriptPart<C3Options> {
      *
      * @return
      */
-    public C3SizeOptions getSize() {
+    public C3SizeOptions<?> getSize() {
         if (size == null) {
-            size = new C3SizeOptions();
+            size = new C3SizeOptions<>();
         }
         return size;
     }
@@ -127,8 +132,10 @@ public class C3Options extends JavaScriptPart<C3Options> {
      *
      * @param size
      */
-    public void setSize(C3SizeOptions size) {
+    @SuppressWarnings("unchecked")
+    public J setSize(C3SizeOptions<?> size) {
         this.size = size;
+        return (J) this;
     }
 
     /**
@@ -136,15 +143,17 @@ public class C3Options extends JavaScriptPart<C3Options> {
      *
      * @return
      */
-    public C3PaddingOptions getPadding() {
+    public C3PaddingOptions<?> getPadding() {
         if (padding == null) {
-            padding = new C3PaddingOptions();
+            padding = new C3PaddingOptions<>();
         }
         return padding;
     }
 
-    public void setPadding(C3PaddingOptions padding) {
+    @SuppressWarnings("unchecked")
+    public J setPadding(C3PaddingOptions<?> padding) {
         this.padding = padding;
+        return (J) this;
     }
 
     /**
@@ -152,9 +161,9 @@ public class C3Options extends JavaScriptPart<C3Options> {
      *
      * @return
      */
-    public C3ColourOptions getColor() {
+    public C3ColourOptions<?> getColor() {
         if (color == null) {
-            color = new C3ColourOptions();
+            color = new C3ColourOptions<>();
         }
         return color;
     }
@@ -164,8 +173,10 @@ public class C3Options extends JavaScriptPart<C3Options> {
      *
      * @param color
      */
-    public void setColor(C3ColourOptions color) {
+    @SuppressWarnings("unchecked")
+    public J setColor(C3ColourOptions<?> color) {
         this.color = color;
+        return (J) this;
     }
 
     /**
@@ -173,9 +184,9 @@ public class C3Options extends JavaScriptPart<C3Options> {
      *
      * @return
      */
-    public C3InteractionsOptions getInteraction() {
+    public C3InteractionsOptions<?> getInteraction() {
         if (interaction == null) {
-            interaction = new C3InteractionsOptions();
+            interaction = new C3InteractionsOptions<>();
         }
         return interaction;
     }
@@ -185,8 +196,10 @@ public class C3Options extends JavaScriptPart<C3Options> {
      *
      * @param interaction
      */
-    public void setInteraction(C3InteractionsOptions interaction) {
+    @SuppressWarnings("unchecked")
+    public J setInteraction(C3InteractionsOptions<?> interaction) {
         this.interaction = interaction;
+        return (J) this;
     }
 
     /**
@@ -194,9 +207,9 @@ public class C3Options extends JavaScriptPart<C3Options> {
      *
      * @return
      */
-    public C3TransitionOptions getTransition() {
+    public C3TransitionOptions<?> getTransition() {
         if (transition == null) {
-            transition = new C3TransitionOptions();
+            transition = new C3TransitionOptions<>();
         }
         return transition;
     }
@@ -206,8 +219,10 @@ public class C3Options extends JavaScriptPart<C3Options> {
      *
      * @param transition
      */
-    public void setTransition(C3TransitionOptions transition) {
+    @SuppressWarnings("unchecked")
+    public J setTransition(C3TransitionOptions<?> transition) {
         this.transition = transition;
+        return (J) this;
     }
 
     /**
@@ -215,9 +230,9 @@ public class C3Options extends JavaScriptPart<C3Options> {
      *
      * @return
      */
-    public C3DataOptions getData() {
+    public C3DataOptions<?> getData() {
         if (data == null) {
-            data = new C3DataOptions();
+            data = new C3DataOptions<>();
         }
         return data;
     }
@@ -226,8 +241,10 @@ public class C3Options extends JavaScriptPart<C3Options> {
      *
      * Sets the data object
      */
-    public void setData(C3DataOptions data) {
+    @SuppressWarnings("unchecked")
+    public J setData(C3DataOptions<?> data) {
         this.data = data;
+        return (J) this;
     }
 
     /**
@@ -247,8 +264,10 @@ public class C3Options extends JavaScriptPart<C3Options> {
      *
      * @param axis
      */
-    public void setAxis(C3AxisOptions axis) {
+    @SuppressWarnings("unchecked")
+    public J setAxis(C3AxisOptions axis) {
         this.axis = axis;
+        return (J) this;
     }
 
     /**
@@ -268,8 +287,10 @@ public class C3Options extends JavaScriptPart<C3Options> {
      *
      * @param grid
      */
-    public void setGrid(C3GridOptions grid) {
+    @SuppressWarnings("unchecked")
+    public J setGrid(C3GridOptions grid) {
         this.grid = grid;
+        return (J) this;
     }
 
     /**
@@ -289,8 +310,10 @@ public class C3Options extends JavaScriptPart<C3Options> {
      *
      * @param region
      */
-    public void setRegion(C3RegionOptions region) {
+    @SuppressWarnings("unchecked")
+    public J setRegion(C3RegionOptions region) {
         this.region = region;
+        return (J) this;
     }
 
     /**
@@ -310,8 +333,10 @@ public class C3Options extends JavaScriptPart<C3Options> {
      *
      * @param legend
      */
-    public void setLegend(C3LegendOptions legend) {
+    @SuppressWarnings("unchecked")
+    public J setLegend(C3LegendOptions legend) {
         this.legend = legend;
+        return (J) this;
     }
 
     /**
@@ -331,8 +356,10 @@ public class C3Options extends JavaScriptPart<C3Options> {
      *
      * @param tooltip
      */
-    public void setTooltip(C3TooltipOptions tooltip) {
+    @SuppressWarnings("unchecked")
+    public J setTooltip(C3TooltipOptions tooltip) {
         this.tooltip = tooltip;
+        return (J) this;
     }
 
     /**
@@ -354,8 +381,10 @@ public class C3Options extends JavaScriptPart<C3Options> {
      *
      * @param subchart
      */
-    public void setSubchart(C3SubchartOptions subchart) {
+    @SuppressWarnings("unchecked")
+    public J setSubchart(C3SubchartOptions subchart) {
         this.subchart = subchart;
+        return (J) this;
     }
 
     /**
@@ -375,8 +404,10 @@ public class C3Options extends JavaScriptPart<C3Options> {
      *
      * @param zoom
      */
-    public void setZoom(C3ZoomOptions zoom) {
+    @SuppressWarnings("unchecked")
+    public J setZoom(C3ZoomOptions zoom) {
         this.zoom = zoom;
+        return (J) this;
     }
 
     /**
@@ -396,7 +427,9 @@ public class C3Options extends JavaScriptPart<C3Options> {
      *
      * @param point
      */
-    public void setPoint(C3PointOptions point) {
+    @SuppressWarnings("unchecked")
+    public J setPoint(C3PointOptions point) {
         this.point = point;
+        return (J) this;
     }
 }

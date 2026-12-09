@@ -6,7 +6,7 @@ import com.jwebmp.core.htmlbuilder.javascript.JavaScriptPart;
  * @author GedMarc
  * @since 09 Mar 2016
  */
-public class C3TransitionOptions extends JavaScriptPart<C3TransitionOptions> {
+public class C3TransitionOptions<J extends C3TransitionOptions<J>> extends JavaScriptPart<J> {
 
     private Integer duration;
 
@@ -36,7 +36,9 @@ public class C3TransitionOptions extends JavaScriptPart<C3TransitionOptions> {
      *
      * @param duration
      */
-    public void setDuration(Integer duration) {
+    @SuppressWarnings("unchecked")
+    public J setDuration(Integer duration) {
         this.duration = duration;
+        return (J) this;
     }
 }

@@ -49,10 +49,12 @@ public class C3RowData<D> extends ArrayList<D> implements Comparable<C3RowData> 
     /**
      * Sets the type for the C3Row Data
      *
-     * @param type
+     * @param type the type
+     * @return this row, for fluent calls
      */
-    public void setType(C3RowDataType type) {
+    public C3RowData<D> setType(C3RowDataType type) {
         this.type = type;
+        return this;
     }
 
     @Override

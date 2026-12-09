@@ -6,7 +6,7 @@ import com.jwebmp.core.htmlbuilder.javascript.JavaScriptPart;
  * @author GedMarc
  * @since 09 Mar 2016
  */
-public class C3InteractionsOptions extends JavaScriptPart<C3InteractionsOptions> {
+public class C3InteractionsOptions<J extends C3InteractionsOptions<J>> extends JavaScriptPart<J> {
 
     private Boolean enabled;
 
@@ -32,7 +32,9 @@ public class C3InteractionsOptions extends JavaScriptPart<C3InteractionsOptions>
      *
      * @param enabled
      */
-    public void setEnabled(Boolean enabled) {
+    @SuppressWarnings("unchecked")
+    public J setEnabled(Boolean enabled) {
         this.enabled = enabled;
+        return (J) this;
     }
 }

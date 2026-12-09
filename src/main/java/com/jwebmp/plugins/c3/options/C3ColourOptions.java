@@ -8,7 +8,7 @@ import java.util.List;
  * @author GedMarc
  * @since 09 Mar 2016
  */
-public class C3ColourOptions extends JavaScriptPart<C3ColourOptions> {
+public class C3ColourOptions<J extends C3ColourOptions<J>> extends JavaScriptPart<J> {
 
     /**
      * List of colour patterns
@@ -66,8 +66,10 @@ public class C3ColourOptions extends JavaScriptPart<C3ColourOptions> {
      *
      * @param pattern
      */
-    public void setPattern(List<String> pattern) {
+    @SuppressWarnings("unchecked")
+    public J setPattern(List<String> pattern) {
         this.pattern = pattern;
+        return (J) this;
     }
 
     /**
@@ -84,7 +86,9 @@ public class C3ColourOptions extends JavaScriptPart<C3ColourOptions> {
      *
      * @param threshold
      */
-    public void setThreshold(String threshold) {
+    @SuppressWarnings("unchecked")
+    public J setThreshold(String threshold) {
         this.threshold = threshold;
+        return (J) this;
     }
 }

@@ -45,9 +45,11 @@ public class C3DataColumnHeader extends JavaScriptPart<C3DataColumnHeader> {
     /**
      * Sets this columns currently assigned name
      *
-     * @param name
+     * @param name the name
+     * @return this header, for fluent calls
      */
-    public void setName(String name) {
+    public C3DataColumnHeader setName(String name) {
         this.name = name;
+        return this;
     }
 }

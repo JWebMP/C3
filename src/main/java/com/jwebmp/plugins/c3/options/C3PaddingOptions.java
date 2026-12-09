@@ -6,7 +6,7 @@ import com.jwebmp.core.htmlbuilder.javascript.JavaScriptPart;
  * @author GedMarc
  * @since 09 Mar 2016
  */
-public class C3PaddingOptions extends JavaScriptPart<C3PaddingOptions> {
+public class C3PaddingOptions<J extends C3PaddingOptions<J>> extends JavaScriptPart<J> {
 
     private Integer top;
     private Integer left;
@@ -31,8 +31,10 @@ public class C3PaddingOptions extends JavaScriptPart<C3PaddingOptions> {
      *
      * @param top
      */
-    public void setTop(Integer top) {
+    @SuppressWarnings("unchecked")
+    public J setTop(Integer top) {
         this.top = top;
+        return (J) this;
     }
 
     /**
@@ -49,8 +51,10 @@ public class C3PaddingOptions extends JavaScriptPart<C3PaddingOptions> {
      *
      * @param left
      */
-    public void setLeft(Integer left) {
+    @SuppressWarnings("unchecked")
+    public J setLeft(Integer left) {
         this.left = left;
+        return (J) this;
     }
 
     /**
@@ -67,8 +71,10 @@ public class C3PaddingOptions extends JavaScriptPart<C3PaddingOptions> {
      *
      * @param right
      */
-    public void setRight(Integer right) {
+    @SuppressWarnings("unchecked")
+    public J setRight(Integer right) {
         this.right = right;
+        return (J) this;
     }
 
     /**
@@ -85,7 +91,9 @@ public class C3PaddingOptions extends JavaScriptPart<C3PaddingOptions> {
      *
      * @param bottom
      */
-    public void setBottom(Integer bottom) {
+    @SuppressWarnings("unchecked")
+    public J setBottom(Integer bottom) {
         this.bottom = bottom;
+        return (J) this;
     }
 }

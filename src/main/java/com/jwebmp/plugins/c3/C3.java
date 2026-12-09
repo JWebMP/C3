@@ -36,7 +36,7 @@ public class C3 extends Div<C3Children, C3Attributes, C3Features, C3Events, C3> 
     }
 
     @Override
-    public C3Options getOptions() {
+    public C3Options<?> getOptions() {
         return getFeature().getOptions();
     }
 

@@ -19,7 +19,7 @@ import java.util.Map;
  * @author GedMarc
  * @since 09 Mar 2016
  */
-public class C3DataOptions extends JavaScriptPart<C3DataOptions> {
+public class C3DataOptions<J extends C3DataOptions<J>> extends JavaScriptPart<J> {
 
     private String url;
     private JavaScriptPart json;
@@ -89,8 +89,10 @@ public class C3DataOptions extends JavaScriptPart<C3DataOptions> {
      *
      * @param columnHeaders
      */
-    public void setColumnHeaders(List<C3DataColumnHeader> columnHeaders) {
+    @SuppressWarnings("unchecked")
+    public J setColumnHeaders(List<C3DataColumnHeader> columnHeaders) {
         this.columnHeaders = columnHeaders;
+        return (J) this;
     }
 
     /**
@@ -107,8 +109,10 @@ public class C3DataOptions extends JavaScriptPart<C3DataOptions> {
      *
      * @param renderByRow
      */
-    public void setRenderByRow(boolean renderByRow) {
+    @SuppressWarnings("unchecked")
+    public J setRenderByRow(boolean renderByRow) {
         this.renderByRow = renderByRow;
+        return (J) this;
     }
 
     /**
@@ -125,8 +129,10 @@ public class C3DataOptions extends JavaScriptPart<C3DataOptions> {
      *
      * @param renderByColumn
      */
-    public void setRenderByColumn(boolean renderByColumn) {
+    @SuppressWarnings("unchecked")
+    public J setRenderByColumn(boolean renderByColumn) {
         this.renderByColumn = renderByColumn;
+        return (J) this;
     }
 
     /**
@@ -148,8 +154,10 @@ public class C3DataOptions extends JavaScriptPart<C3DataOptions> {
      *
      * @param url
      */
-    public void setUrl(String url) {
+    @SuppressWarnings("unchecked")
+    public J setUrl(String url) {
         this.url = url;
+        return (J) this;
     }
 
     /**
@@ -164,8 +172,10 @@ public class C3DataOptions extends JavaScriptPart<C3DataOptions> {
      *
      * @param json
      */
-    public void setJson(JavaScriptPart json) {
+    @SuppressWarnings("unchecked")
+    public J setJson(JavaScriptPart json) {
         this.json = json;
+        return (J) this;
     }
 
     /**
@@ -185,8 +195,10 @@ public class C3DataOptions extends JavaScriptPart<C3DataOptions> {
      *
      * @param rows
      */
-    public void setRows(C3RowData rows) {
+    @SuppressWarnings("unchecked")
+    public J setRows(C3RowData rows) {
         this.rows = rows;
+        return (J) this;
     }
 
     /**
@@ -206,8 +218,10 @@ public class C3DataOptions extends JavaScriptPart<C3DataOptions> {
      *
      * @param columns
      */
-    public void setColumns(C3ColumnData columns) {
+    @SuppressWarnings("unchecked")
+    public J setColumns(C3ColumnData columns) {
         this.columns = columns;
+        return (J) this;
     }
 
     /**
@@ -224,8 +238,10 @@ public class C3DataOptions extends JavaScriptPart<C3DataOptions> {
      *
      * @param mimeType
      */
-    public void setMimeType(String mimeType) {
+    @SuppressWarnings("unchecked")
+    public J setMimeType(String mimeType) {
         this.mimeType = mimeType;
+        return (J) this;
     }
 
     /**
@@ -245,8 +261,10 @@ public class C3DataOptions extends JavaScriptPart<C3DataOptions> {
      *
      * @param keys
      */
-    public void setKeys(List<String> keys) {
+    @SuppressWarnings("unchecked")
+    public J setKeys(List<String> keys) {
         this.keys = keys;
+        return (J) this;
     }
 
     /**
@@ -271,8 +289,10 @@ public class C3DataOptions extends JavaScriptPart<C3DataOptions> {
      *
      * @param x
      */
-    public void setX(C3DataColumnHeader x) {
+    @SuppressWarnings("unchecked")
+    public J setX(C3DataColumnHeader x) {
         this.x = x;
+        return (J) this;
     }
 
     /**
@@ -296,8 +316,10 @@ public class C3DataOptions extends JavaScriptPart<C3DataOptions> {
      *
      * @param xs
      */
-    public void setXs(Map<C3DataColumnHeader, C3DataXAxis> xs) {
+    @SuppressWarnings("unchecked")
+    public J setXs(Map<C3DataColumnHeader, C3DataXAxis> xs) {
         this.xs = xs;
+        return (J) this;
     }
 
     /**
@@ -314,8 +336,10 @@ public class C3DataOptions extends JavaScriptPart<C3DataOptions> {
      *
      * @param xFormat
      */
-    public void setxFormat(String xFormat) {
+    @SuppressWarnings("unchecked")
+    public J setxFormat(String xFormat) {
         this.xFormat = xFormat;
+        return (J) this;
     }
 
     /**
@@ -332,8 +356,10 @@ public class C3DataOptions extends JavaScriptPart<C3DataOptions> {
      *
      * @param xLocaltime
      */
-    public void setxLocaltime(String xLocaltime) {
+    @SuppressWarnings("unchecked")
+    public J setxLocaltime(String xLocaltime) {
         this.xLocaltime = xLocaltime;
+        return (J) this;
     }
 
     /**
@@ -350,8 +376,10 @@ public class C3DataOptions extends JavaScriptPart<C3DataOptions> {
      *
      * @param xSort
      */
-    public void setxSort(String xSort) {
+    @SuppressWarnings("unchecked")
+    public J setxSort(String xSort) {
         this.xSort = xSort;
+        return (J) this;
     }
 
     /**
@@ -371,8 +399,10 @@ public class C3DataOptions extends JavaScriptPart<C3DataOptions> {
      *
      * @param names
      */
-    public void setNames(Map<C3DataColumnHeader, String> names) {
+    @SuppressWarnings("unchecked")
+    public J setNames(Map<C3DataColumnHeader, String> names) {
         this.names = names;
+        return (J) this;
     }
 
     /**
@@ -396,8 +426,10 @@ public class C3DataOptions extends JavaScriptPart<C3DataOptions> {
      *
      * @param classes
      */
-    public void setClasses(Map<C3DataColumnHeader, String> classes) {
+    @SuppressWarnings("unchecked")
+    public J setClasses(Map<C3DataColumnHeader, String> classes) {
         this.classes = classes;
+        return (J) this;
     }
 
     /**
@@ -417,8 +449,10 @@ public class C3DataOptions extends JavaScriptPart<C3DataOptions> {
      *
      * @param groups
      */
-    public void setGroups(List<List<C3DataColumnHeader>> groups) {
+    @SuppressWarnings("unchecked")
+    public J setGroups(List<List<C3DataColumnHeader>> groups) {
         this.groups = groups;
+        return (J) this;
     }
 
     /**
@@ -438,8 +472,10 @@ public class C3DataOptions extends JavaScriptPart<C3DataOptions> {
      *
      * @param axes
      */
-    public void setAxes(Map<C3DataColumnHeader, C3DataAxesOptions> axes) {
+    @SuppressWarnings("unchecked")
+    public J setAxes(Map<C3DataColumnHeader, C3DataAxesOptions> axes) {
         this.axes = axes;
+        return (J) this;
     }
 
     /**
@@ -460,8 +496,10 @@ public class C3DataOptions extends JavaScriptPart<C3DataOptions> {
      *
      * @param type
      */
-    public void setType(C3GraphTypeOptions type) {
+    @SuppressWarnings("unchecked")
+    public J setType(C3GraphTypeOptions type) {
         this.type = type;
+        return (J) this;
     }
 
     /**
@@ -485,8 +523,10 @@ public class C3DataOptions extends JavaScriptPart<C3DataOptions> {
      *
      * @param types
      */
-    public void setTypes(Map<C3DataColumnHeader, C3GraphTypeOptions> types) {
+    @SuppressWarnings("unchecked")
+    public J setTypes(Map<C3DataColumnHeader, C3GraphTypeOptions> types) {
         this.types = types;
+        return (J) this;
     }
 
     /**
@@ -503,8 +543,10 @@ public class C3DataOptions extends JavaScriptPart<C3DataOptions> {
      *
      * @param labels
      */
-    public void setLabels(Boolean labels) {
+    @SuppressWarnings("unchecked")
+    public J setLabels(Boolean labels) {
         this.labels = labels;
+        return (J) this;
     }
 
     /**
@@ -529,8 +571,10 @@ public class C3DataOptions extends JavaScriptPart<C3DataOptions> {
      *
      * @param order
      */
-    public void setOrder(C3DataOrderOptions order) {
+    @SuppressWarnings("unchecked")
+    public J setOrder(C3DataOrderOptions order) {
         this.order = order;
+        return (J) this;
     }
 
     /**
@@ -559,8 +603,10 @@ public class C3DataOptions extends JavaScriptPart<C3DataOptions> {
      *
      * @param regions
      */
-    public void setRegions(Map<C3DataColumnHeader, C3RegionOptions> regions) {
+    @SuppressWarnings("unchecked")
+    public J setRegions(Map<C3DataColumnHeader, C3RegionOptions> regions) {
         this.regions = regions;
+        return (J) this;
     }
 
     /**
@@ -585,8 +631,10 @@ public class C3DataOptions extends JavaScriptPart<C3DataOptions> {
      *
      * @param color
      */
-    public void setColor(JavascriptFunction color) {
+    @SuppressWarnings("unchecked")
+    public J setColor(JavascriptFunction color) {
         this.color = color;
+        return (J) this;
     }
 
     /**
@@ -606,8 +654,10 @@ public class C3DataOptions extends JavaScriptPart<C3DataOptions> {
      *
      * @param colors
      */
-    public void setColors(Map<C3DataColumnHeader, ColourHex> colors) {
+    @SuppressWarnings("unchecked")
+    public J setColors(Map<C3DataColumnHeader, ColourHex> colors) {
         this.colors = colors;
+        return (J) this;
     }
 
     /**
@@ -627,8 +677,10 @@ public class C3DataOptions extends JavaScriptPart<C3DataOptions> {
      *
      * @param hide
      */
-    public void setHide(List<C3DataColumnHeader> hide) {
+    @SuppressWarnings("unchecked")
+    public J setHide(List<C3DataColumnHeader> hide) {
         this.hide = hide;
+        return (J) this;
     }
 
     /**
@@ -638,15 +690,19 @@ public class C3DataOptions extends JavaScriptPart<C3DataOptions> {
         return empty;
     }
 
-    public void setEmpty(C3DataEmptyOptions empty) {
+    @SuppressWarnings("unchecked")
+    public J setEmpty(C3DataEmptyOptions empty) {
         this.empty = empty;
+        return (J) this;
     }
 
     public C3DataSelectionOptions getSelection() {
         return selection;
     }
 
-    public void setSelection(C3DataSelectionOptions selection) {
+    @SuppressWarnings("unchecked")
+    public J setSelection(C3DataSelectionOptions selection) {
         this.selection = selection;
+        return (J) this;
     }
 }

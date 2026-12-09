@@ -33,7 +33,7 @@ import com.jwebmp.core.services.IPageConfigurator;
         pluginModuleName = "com.jwebmp.plugins.c3",
         pluginStatus = PluginStatus.Released)
 @TsDependency(value = "c3", version = "^0.7.20")
-@NgScript("node_modules/c3/c3.min.js")
+@NgScript(value = "node_modules/c3/c3.min.js", sortOrder = 101)
 @NgStyleSheet("node_modules/c3/c3.min.css")
 public class C3PageConfigurator implements IPageConfigurator<C3PageConfigurator> {
     @Override

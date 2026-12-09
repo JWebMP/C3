@@ -12,7 +12,7 @@ import com.jwebmp.core.htmlbuilder.javascript.JavaScriptPart;
  * 		<p>
  * @since Mar 9, 2016
  */
-public class C3SizeOptions extends JavaScriptPart<C3SizeOptions> {
+public class C3SizeOptions<J extends C3SizeOptions<J>> extends JavaScriptPart<J> {
 
     private Integer width;
     private Integer height;
@@ -39,8 +39,10 @@ public class C3SizeOptions extends JavaScriptPart<C3SizeOptions> {
      *
      * @param width
      */
-    public void setWidth(Integer width) {
+    @SuppressWarnings("unchecked")
+    public J setWidth(Integer width) {
         this.width = width;
+        return (J) this;
     }
 
     /**
@@ -61,7 +63,9 @@ public class C3SizeOptions extends JavaScriptPart<C3SizeOptions> {
      *
      * @param height
      */
-    public void setHeight(Integer height) {
+    @SuppressWarnings("unchecked")
+    public J setHeight(Integer height) {
         this.height = height;
+        return (J) this;
     }
 }
