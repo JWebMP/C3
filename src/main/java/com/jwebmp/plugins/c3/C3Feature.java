@@ -26,8 +26,6 @@ public class C3Feature extends Feature<GlobalFeatures, C3Options<?>, C3Feature> 
         super("C3JSFeature");
         setComponent(forComponent);
         forComponent.setRenderIDAttribute(true);
-        getJavascriptReferences().add(C3JavascriptReferencePool.C3GraphCore.getReference());
-        getCssReferences().add(C3CSSReferencePool.C3GraphCore.getReference());
     }
 
     @Override
